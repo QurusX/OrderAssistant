@@ -1,0 +1,20 @@
+# Окружение
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python мусор
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Данные и логи
+*.log
+gsheets_creds.json
+
+# IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+*.swp
